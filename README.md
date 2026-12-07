@@ -22,15 +22,14 @@ python -m app.server --port 8000 --db-path :memory:
 Abra `http://127.0.0.1:8000`. Para manter sua cole��o entre sess�es, omita `--db-path :memory:`. O banco local ficar� em `var/tcg.sqlite3`, ignorado pelo Git. N�o exponha esta vers�o diretamente na internet: o servidor foi feito para `127.0.0.1` e n�o inclui a infraestrutura operacional de um servi�o p�blico.
 
 ```powershell
-python -m unittest discover -s tests -p test_domain.py -v
-python -m unittest discover -s tests -p test_api.py -v
+python -m unittest discover -s tests -q
 ```
 
 ## Dados, direitos e limites
 
-O cat�logo parcial em `data/cards.json` deriva de registros TCGdex e inclui a fonte de cada carta. Os metadados da base TCGdex s�o licenciados sob MIT; veja [`THIRD_PARTY.md`](THIRD_PARTY.md). As imagens das cartas **n�o** s�o armazenadas aqui: a interface usa URLs externas, com direitos pertencentes aos respectivos titulares. Este projeto n�o � afiliado � The Pok�mon Company.
+O cat�logo de demonstra��o em `data/cards.json` traz 35 impress�es e deriva de registros TCGdex e inclui a fonte de cada carta. Os metadados da base TCGdex s�o licenciados sob MIT; veja [`THIRD_PARTY.md`](THIRD_PARTY.md) e a [licen�a original](LICENSES/TCGdex-LICENSE). As imagens das cartas **n�o** s�o armazenadas aqui: a interface usa URLs externas, com direitos pertencentes aos respectivos titulares. Este projeto n�o � afiliado � The Pok�mon Company.
 
-As listas de torneio do arquivo local original n�o acompanham esta publica��o porque sua redistribui��o n�o foi confirmada. `data/deck_examples.json` � uma lista vazia v�lida para a interface; h� c�digo e contrato de importa��o para adicionar exemplos ap�s uma revis�o de direitos e proveni�ncia. Alguns testes hist�ricos de integra��o de listas dependem desse conjunto privado de pesquisa e n�o s�o parte da su�te indicada acima.
+As listas de torneio do arquivo local original n�o acompanham esta publica��o porque sua redistribui��o n�o foi confirmada. `data/deck_examples.json` � uma lista vazia v�lida para a interface; h� c�digo e contrato de importa��o para adicionar exemplos ap�s uma revis�o de direitos e proveni�ncia. Os 111 testes da distribui��o p�blica passaram com o recorte de dados inclu�do.
 
 O cat�logo n�o cobre todas as cartas, idioma ou legalidade atual do formato Padr�o brasileiro. Legalidade desconhecida n�o � tratada como v�lida, e n�o existe integra��o licenciada de pre�os. Uma estimativa parcial nunca deve ser confundida com custo final.
 
