@@ -1,0 +1,1056 @@
+{
+  "schemaVersion": 1,
+  "coverage": "Recorte p�blico de 35 impress�es para execu��o local; legalidade pendente, sem pre�os. Dados originais TCGdex com atribui��o e fonte por registro.",
+  "sources": [
+    {
+      "name": "TCGdex - registros individuais EN",
+      "url": "https://tcgdex.dev/rest/cards",
+      "accessedAt": "2026-11-29",
+      "notes": "API p�blica consultada sem chave. sourceUrl em cada impress�o aponta o JSON exato; nomes, tipos, n�meros, marca, variantes e efeitos conferidos. legal.standard n�o foi promovido a legalidade brasileira. Valores EUR/USD do provedor foram descartados. URLs de imagem s� inclu�das ap�s GET 200 image/webp; energias sem imagem ficam null."
+    },
+    {
+      "name": "Play! Pok�mon TCG Tournament Handbook - revis�o 21/05/2026",
+      "url": "https://mcdn.pokemon.com/pokemon-prod/raw/upload/v1/live/static-assets/content-assets/cms2/pdf/play-pokemon/rules/play-pokemon-tcg-tournament-handbook-en.pdf",
+      "accessedAt": "2026-11-29",
+      "notes": "Se��es 2.3, 4 e 4.1: idioma, constru��o e marcas do formato f�sico. N�o substitui revis�o atual de banimentos/erratas."
+    },
+    {
+      "name": "Pok�mon TCG Rulebook - Paradox Rift",
+      "url": "https://assets.pokemon.com/assets/cms2/pdf/trading-card-game/rulebook/par_rulebook_en.pdf",
+      "accessedAt": "2026-11-29",
+      "notes": "P�ginas 21-22: nomes, quatro c�pias mesmo com ataques distintos, exce��o de energia b�sica, 60 cartas e pelo menos um Pok�mon B�sico."
+    },
+    {
+      "name": "Play! Pok�mon - regras BR",
+      "url": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+      "accessedAt": "2026-11-29",
+      "notes": "Explica rota��o, reimpress�es e erratas. P�gina de banimentos e PDF de erratas no www.pokemon.com retornaram iframe sem conte�do verific�vel nesta consulta; pend�ncia mantida."
+    },
+    {
+      "name": "TCGdex cards-database - licen�a e atribui��o",
+      "url": "https://raw.githubusercontent.com/tcgdex/cards-database/master/LICENSE",
+      "accessedAt": "2026-11-29",
+      "notes": "Dados do projeto sob MIT, Copyright (c) 2021 TCGdex. Texto integral da licen�a em docs/pesquisa-cartas.md. Imagens e marcas Pok�mon t�m titulares pr�prios; nenhuma imagem foi baixada para distribui��o no reposit�rio."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/me01",
+      "accessedAt": "2026-11-30T00:02:56.347974+00:00",
+      "notes": "Snapshot can�nico SHA-256 cd346a851cdcd2b2d0b5868115e11dbba45d76ee29f02c17c28485331ecd95f1; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/me02.5",
+      "accessedAt": "2026-11-30T00:02:57.373488+00:00",
+      "notes": "Snapshot can�nico SHA-256 d2294d35e8e5df7d9753754ffae746d73526a679b2f6ddb646fe05363f06b90f; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/me03",
+      "accessedAt": "2026-11-30T00:02:58.390752+00:00",
+      "notes": "Snapshot can�nico SHA-256 30464655a9e9882ab2190344971f9c156b9b46a9258be507ea92ae18cd9d5dc9; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/me04",
+      "accessedAt": "2026-11-30T00:02:59.375620+00:00",
+      "notes": "Snapshot can�nico SHA-256 6a93b87917544a1927ac7728e726de0e337da05ab60b2a69d9aece30b6ab6cdf; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/mee",
+      "accessedAt": "2026-11-30T00:03:00.185870+00:00",
+      "notes": "Snapshot can�nico SHA-256 079e390536d3014e96ad9ca2129303cfd6352dd66b2af45d1fbd8ba0613ce2e9; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/sv05",
+      "accessedAt": "2026-11-30T00:03:01.377542+00:00",
+      "notes": "Snapshot can�nico SHA-256 88a46c7d2fd406c6955bdacabceb19fdf5ca6cfe99aeaf022bc588127e37f4b2; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/sv06",
+      "accessedAt": "2026-11-30T00:03:02.410477+00:00",
+      "notes": "Snapshot can�nico SHA-256 657a8567b5d8b40ffbab1dffaa7886bdcaa00aa342198300f141a1d132440076; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/sv06.5",
+      "accessedAt": "2026-11-30T00:03:03.353882+00:00",
+      "notes": "Snapshot can�nico SHA-256 cf3cbc9ff78cd1a59612ac715edeece47ef5966f6d20bc24aa9e43449da953b7; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/sv08",
+      "accessedAt": "2026-11-30T00:03:04.400168+00:00",
+      "notes": "Snapshot can�nico SHA-256 ce48780f0c2ff52ffaef1de79244f3b37e31abaf736d5d518ea82fca96d668e9; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/sv08.5",
+      "accessedAt": "2026-11-30T00:03:05.472735+00:00",
+      "notes": "Snapshot can�nico SHA-256 85d8414c7282bc4d3604ac3c24b91cf972e47c1078debc2dda726618876d4958; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/sv09",
+      "accessedAt": "2026-11-30T00:03:06.382758+00:00",
+      "notes": "Snapshot can�nico SHA-256 7dc01cace60014cfc2fd3ae9ecaad03e7627dad59ebd47ecd3589fa24f24cd59; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "TCGdex EN - expans�o em snapshot",
+      "url": "https://api.tcgdex.net/v2/en/sets/sv10",
+      "accessedAt": "2026-11-30T00:03:07.398670+00:00",
+      "notes": "Snapshot can�nico SHA-256 6b407f486b01ae0d1fbcc55b1d705a59242840f734a9eb575420d1913ae2c0cf; dados brutos no cache; pre�os estrangeiros n�o projetados no cat�logo. Cat�logo pendente de auditoria individual."
+    },
+    {
+      "name": "Limitless TCG - imagens principais das refer�ncias exatas",
+      "url": "https://limitlesstcg.com/cards",
+      "accessedAt": "2026-11-30",
+      "notes": "URLs PNG copiadas literalmente de imageUrl em data/deck_examples.json ap�s auditoria da associa��o � �ncora exata Limitless por setCode, number e sourceName. A mesma imagem � usada para as impress�es normal/reverse/holo do mesmo n�mero; n�o identifica acabamento e n�o escolhe preferredPrintId."
+    }
+  ],
+  "playableCards": [
+    {
+      "id": "play:twm-135",
+      "name": "Eevee",
+      "category": "pokemon",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:eevee",
+      "rulesText": "Basic Pok�mon. HP 50. Colorless. Ascension [Colorless]: Search your deck for a card that evolves from this Pok�mon and put it onto this Pok�mon to evolve it. Then, shuffle your deck. Quick Attack [Colorless, Colorless, Colorless] 20+: Flip a coin. If heads, this attack does 20 more damage. Weakness: Fighting �2. Retreat: 1.",
+      "equivalenceNote": "TWM 135 normal/reverse e TWM 188 holo: mesmo nome, HP 50, tipo Colorless, est�gio Basic, ataques/custos/efeitos, fraqueza e recuo nos registros https://api.tcgdex.net/v2/en/cards/sv06-135 e https://api.tcgdex.net/v2/en/cards/sv06-188 em 29/11/2026. Agrupamento curado apenas dessas artes/acabamentos; n�o inclui Eevee OBF 166. Equival�ncia n�o certifica legalidade.",
+      "isBasic": true
+    },
+    {
+      "id": "play:obf-166",
+      "name": "Eevee",
+      "category": "pokemon",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:eevee",
+      "rulesText": "Basic Pok�mon. HP 70. Colorless. Cheer Up [Colorless]: Attach an Energy card from your hand to 1 of your Pok�mon. Kick [Colorless, Colorless] 20. Weakness: Fighting �2. Retreat: 1.",
+      "equivalenceNote": "Identidade distinta de TWM 135: HP e ataques diferentes, conforme https://api.tcgdex.net/v2/en/cards/sv03-166. Compartilha apenas limite por nome Eevee, n�o slots jog�veis.",
+      "isBasic": true
+    },
+    {
+      "id": "play:tef-144",
+      "name": "Buddy-Buddy Poffin",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:buddy-buddy-poffin",
+      "rulesText": "Item. Search your deck for up to 2 Basic Pok�mon with 70 HP or less and put them onto your Bench. Then, shuffle your deck.",
+      "equivalenceNote": null
+    },
+    {
+      "id": "play:tef-159",
+      "name": "Rescue Board",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:rescue-board",
+      "rulesText": "Pok�mon Tool. The Retreat Cost of the Pok�mon this card is attached to is {C} less. If that Pok�mon's remaining HP is 30 or less, it has no Retreat Cost.",
+      "equivalenceNote": null
+    },
+    {
+      "id": "play:sve-001",
+      "name": "Grass Energy",
+      "category": "energy",
+      "copyLimit": null,
+      "copyLimitKey": "name:en:grass-energy",
+      "rulesText": "Basic Energy (Grass).",
+      "equivalenceNote": "Energia b�sica, n�o especial: category=Energy e energyType=Normal em https://api.tcgdex.net/v2/en/cards/sve-001. Exce��o do limite por nome comprovada pelo rulebook p.22: https://assets.pokemon.com/assets/cms2/pdf/trading-card-game/rulebook/par_rulebook_en.pdf. Nome EN preservado; rulesText � resumo descritivo, n�o transcri��o da carta."
+    },
+    {
+      "id": "play:sve-002",
+      "name": "Fire Energy",
+      "category": "energy",
+      "copyLimit": null,
+      "copyLimitKey": "name:en:fire-energy",
+      "rulesText": "Basic Energy (Fire).",
+      "equivalenceNote": "Energia b�sica, n�o especial: category=Energy e energyType=Normal em https://api.tcgdex.net/v2/en/cards/sve-002. Exce��o do limite por nome comprovada pelo rulebook p.22: https://assets.pokemon.com/assets/cms2/pdf/trading-card-game/rulebook/par_rulebook_en.pdf. Nome EN preservado; rulesText � resumo descritivo, n�o transcri��o da carta."
+    },
+    {
+      "id": "play:sve-005",
+      "name": "Psychic Energy",
+      "category": "energy",
+      "copyLimit": null,
+      "copyLimitKey": "name:en:psychic-energy",
+      "rulesText": "Basic Energy (Psychic).",
+      "equivalenceNote": "Energia b�sica, n�o especial: category=Energy e energyType=Normal em https://api.tcgdex.net/v2/en/cards/sve-005. Exce��o do limite por nome comprovada pelo rulebook p.22: https://assets.pokemon.com/assets/cms2/pdf/trading-card-game/rulebook/par_rulebook_en.pdf. Nome EN preservado; rulesText � resumo descritivo, n�o transcri��o da carta."
+    },
+    {
+      "id": "play:tcgdex:me01-114",
+      "name": "Boss's Orders",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:boss's orders",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"Switch in 1 of your opponent's Benched Pok�mon to the Active Spot.\", \"rarity\": \"Uncommon\", \"trainerType\": \"Supporter\"}",
+      "equivalenceNote": "TCGdex EN me01-114: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/me01-114; snapshot SHA-256 11a1cff0db2f5002fbeca004af0ffb10ce63460ba8eaa59ab5e68ed31fe444aa; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"cd346a851cdcd2b2d0b5868115e11dbba45d76ee29f02c17c28485331ecd95f1\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/me01\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:me01-131",
+      "name": "Ultra Ball",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:ultra ball",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"You can use this card only if you discard 2 other cards from your hand.\\n\\nSearch your deck for a Pok�mon, reveal it, and put it into your hand. Then, shuffle your deck.\", \"rarity\": \"Common\", \"trainerType\": \"Item\"}",
+      "equivalenceNote": "TCGdex EN me01-131: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/me01-131; snapshot SHA-256 5806dc38a96043a5835a125c8ba0ea2bf1a8bdb8f26ef61d73c4a90feea45b8a; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"cd346a851cdcd2b2d0b5868115e11dbba45d76ee29f02c17c28485331ecd95f1\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/me01\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:me02.5-142",
+      "name": "Fezandipiti ex",
+      "category": "pokemon",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:fezandipiti ex",
+      "rulesText": "{\"abilities\": [{\"effect\": \"Once during your turn, if any of your Pok�mon were Knocked Out during your opponent's last turn, you may draw 3 cards. You can't use more than 1 Flip the Script Ability each turn.\", \"name\": \"Flip the Script\", \"type\": \"Ability\"}], \"attacks\": [{\"cost\": [\"Colorless\", \"Colorless\", \"Colorless\"], \"effect\": \"This attack does 100 damage to 1 of your opponent's Pok�mon. (Don't apply Weakness and Resistance for Benched Pok�mon.)\", \"name\": \"Cruel Arrow\"}], \"category\": \"Pokemon\", \"hp\": 210, \"rarity\": \"Double rare\", \"retreat\": 1, \"stage\": \"Basic\", \"suffix\": \"ex\", \"types\": [\"Darkness\"], \"weaknesses\": [{\"type\": \"Fighting\", \"value\": \"�2\"}]}",
+      "equivalenceNote": "TCGdex EN me02.5-142: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/me02.5-142; snapshot SHA-256 e3334bf9c179194f085fde3fa09127933304f70e984aeade393c3940562ced9c; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"d2294d35e8e5df7d9753754ffae746d73526a679b2f6ddb646fe05363f06b90f\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/me02.5\"}. Legalidade Standard BR pendente de auditoria individual.",
+      "isBasic": true
+    },
+    {
+      "id": "play:tcgdex:me02.5-196",
+      "name": "Night Stretcher",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:night stretcher",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"Put a Pok�mon or a Basic Energy card from your discard pile into your hand.\", \"rarity\": \"Common\", \"trainerType\": \"Item\"}",
+      "equivalenceNote": "TCGdex EN me02.5-196: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/me02.5-196; snapshot SHA-256 99c452c53541d62e2bdbf7e23b0ccaad8fe212919332304fd0ded2b63aff1843; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"d2294d35e8e5df7d9753754ffae746d73526a679b2f6ddb646fe05363f06b90f\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/me02.5\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:me03-081",
+      "name": "Pok� Pad",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:pok� pad",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"Search your deck for a Pok�mon that doesn't have a Rule Box, reveal it, and put it into your hand. Then, shuffle your deck. (Pok�mon ex, Pok�mon V, etc. have Rule Boxes.)\", \"rarity\": \"Uncommon\", \"trainerType\": \"Item\"}",
+      "equivalenceNote": "TCGdex EN me03-081: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/me03-081; snapshot SHA-256 efe8fceaf7c0e720174f6f64e7c21a2b6a7e3ec5200390e36be459fe781318cd; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"30464655a9e9882ab2190344971f9c156b9b46a9258be507ea92ae18cd9d5dc9\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/me03\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:me04-082",
+      "name": "Special Red Card",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:special red card",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"You can use this card only if your opponent has 3 or fewer Prize cards remaining.\\n\\nYour opponent shuffles their hand and puts it on the bottom of their deck. If they put any cards on the bottom of their deck in this way, they draw 3 cards.\", \"rarity\": \"Uncommon\", \"trainerType\": \"Item\"}",
+      "equivalenceNote": "TCGdex EN me04-082: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/me04-082; snapshot SHA-256 deea2f1e1efae1d42ce54b25befb32f8f5c794a45ed0363645541d9b6c30b639; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"6a93b87917544a1927ac7728e726de0e337da05ab60b2a69d9aece30b6ab6cdf\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/me04\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:sv06-095",
+      "name": "Munkidori",
+      "category": "pokemon",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:munkidori",
+      "rulesText": "{\"abilities\": [{\"effect\": \"Once during your turn, if this Pok�mon has any {D} Energy attached, you may move up to 3 damage counters from 1 of your Pok�mon to 1 of your opponent's Pok�mon.\", \"name\": \"Adrena-Brain\", \"type\": \"Ability\"}], \"attacks\": [{\"cost\": [\"Psychic\", \"Colorless\"], \"damage\": 60, \"effect\": \"Your opponent's Active Pok�mon is now Confused.\", \"name\": \"Mind Bend\"}], \"category\": \"Pokemon\", \"hp\": 110, \"rarity\": \"Rare\", \"resistances\": [{\"type\": \"Fighting\", \"value\": \"-30\"}], \"retreat\": 1, \"stage\": \"Basic\", \"types\": [\"Psychic\"], \"weaknesses\": [{\"type\": \"Darkness\", \"value\": \"�2\"}]}",
+      "equivalenceNote": "TCGdex EN sv06-095: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv06-095; snapshot SHA-256 81fd28aa7aaf6c3c37d948f681e6c376759c7e1618a5d604d12cb3ab7c346561; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"657a8567b5d8b40ffbab1dffaa7886bdcaa00aa342198300f141a1d132440076\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv06\"}. Legalidade Standard BR pendente de auditoria individual.",
+      "isBasic": true
+    },
+    {
+      "id": "play:tcgdex:sv06-163",
+      "name": "Secret Box",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:secret box",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"You can use this card only if you discard 3 other cards from your hand.\\n\\nSearch your deck for an Item card, a Pok�mon Tool card, a Supporter card, and a Stadium card, reveal them, and put them into your hand. Then, shuffle your deck.\", \"rarity\": \"ACE SPEC Rare\", \"trainerType\": \"Item\"}",
+      "equivalenceNote": "TCGdex EN sv06-163: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv06-163; snapshot SHA-256 f7b65067d828b92ca473f11b2183c14da898933176a084737d349fbed84b7288; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"657a8567b5d8b40ffbab1dffaa7886bdcaa00aa342198300f141a1d132440076\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv06\"}. Legalidade Standard BR pendente de auditoria individual.",
+      "specialRules": [
+        {
+          "key": "ace-spec",
+          "limit": 1,
+          "sourceUrl": "https://press.pokemon.com/en/MEDIA-ALERT-New-Pokemon-TCG-Scarlet-VioletTemporal-Force"
+        }
+      ]
+    },
+    {
+      "id": "play:tcgdex:sv06.5-039",
+      "name": "Pecharunt ex",
+      "category": "pokemon",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:pecharunt ex",
+      "rulesText": "{\"abilities\": [{\"effect\": \"Once during your turn, you may switch 1 of your Benched {D} Pok�mon, except any Pecharunt ex, with your Active Pok�mon. If you do, the new Active Pok�mon is now Poisoned. You can't use more than 1 Subjugating Chains Ability each turn.\", \"name\": \"Subjugating Chains\", \"type\": \"Ability\"}], \"attacks\": [{\"cost\": [\"Darkness\", \"Darkness\"], \"damage\": \"60�\", \"effect\": \"This attack does 60 damage for each Prize card your opponent has taken.\", \"name\": \"Irritated Outburst\"}], \"category\": \"Pokemon\", \"hp\": 190, \"rarity\": \"Double rare\", \"retreat\": 1, \"stage\": \"Basic\", \"suffix\": \"ex\", \"types\": [\"Darkness\"], \"weaknesses\": [{\"type\": \"Fighting\", \"value\": \"�2\"}]}",
+      "equivalenceNote": "TCGdex EN sv06.5-039: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv06.5-039; snapshot SHA-256 c82c6b88ccb216a90ccb35a77df651a94997508e510f31ac3f57889d03841159; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"cf3cbc9ff78cd1a59612ac715edeece47ef5966f6d20bc24aa9e43449da953b7\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv06.5\"}. Legalidade Standard BR pendente de auditoria individual.",
+      "isBasic": true
+    },
+    {
+      "id": "play:tcgdex:sv08-170",
+      "name": "Cyrano",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:cyrano",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"Search your deck for up to 3 Pok�mon ex, reveal them, and put them into your hand. Then, shuffle your deck.\", \"rarity\": \"Uncommon\", \"trainerType\": \"Supporter\"}",
+      "equivalenceNote": "TCGdex EN sv08-170: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv08-170; snapshot SHA-256 04a652059ddd3c17eb9718cff7d8d9587f1979754733197493ccd4c908605833; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"ce48780f0c2ff52ffaef1de79244f3b37e31abaf736d5d518ea82fca96d668e9\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv08\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:sv08-177",
+      "name": "Gravity Mountain",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:gravity mountain",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"Each Stage 2 Pok�mon in play (both yours and your opponent's) gets -30 HP.\", \"rarity\": \"Uncommon\", \"trainerType\": \"Stadium\"}",
+      "equivalenceNote": "TCGdex EN sv08-177: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv08-177; snapshot SHA-256 591890f79a74dc8270fab8b8aad6a5d7448c688fa50f0a02c7d36e0796e9f371; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"ce48780f0c2ff52ffaef1de79244f3b37e31abaf736d5d518ea82fca96d668e9\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv08\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:sv09-097",
+      "name": "N's Zorua",
+      "category": "pokemon",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:n's zorua",
+      "rulesText": "{\"attacks\": [{\"cost\": [\"Darkness\"], \"damage\": 20, \"name\": \"Scratch\"}], \"category\": \"Pokemon\", \"hp\": 70, \"rarity\": \"Common\", \"retreat\": 1, \"stage\": \"Basic\", \"types\": [\"Darkness\"], \"weaknesses\": [{\"type\": \"Grass\", \"value\": \"�2\"}]}",
+      "equivalenceNote": "TCGdex EN sv09-097: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv09-097; snapshot SHA-256 b222828f8a150dd8f1c7ca893e75ad727116a0bd664c0662fec14ee62124e4de; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"7dc01cace60014cfc2fd3ae9ecaad03e7627dad59ebd47ecd3589fa24f24cd59\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv09\"}. Legalidade Standard BR pendente de auditoria individual.",
+      "isBasic": true
+    },
+    {
+      "id": "play:tcgdex:sv09-143",
+      "name": "Black Belt's Training",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:black belt's training",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"During this turn, attacks used by your Pok�mon do 40 more damage to your opponent's Active Pok�mon ex (before applying Weakness and Resistance).\", \"rarity\": \"Common\", \"trainerType\": \"Supporter\"}",
+      "equivalenceNote": "TCGdex EN sv09-143: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv09-143; snapshot SHA-256 c0192c70f9dceaed0808f455058c13fbcc764165507b3b2bfc3c7f4f49df5ece; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"7dc01cace60014cfc2fd3ae9ecaad03e7627dad59ebd47ecd3589fa24f24cd59\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv09\"}. Legalidade Standard BR pendente de auditoria individual."
+    },
+    {
+      "id": "play:tcgdex:sv10-180",
+      "name": "Team Rocket's Watchtower",
+      "category": "trainer",
+      "copyLimit": 4,
+      "copyLimitKey": "name:en:team rocket's watchtower",
+      "rulesText": "{\"category\": \"Trainer\", \"effect\": \"{C} Pok�mon in play (both yours and your opponent's) have no Abilities.\", \"rarity\": \"Uncommon\", \"trainerType\": \"Stadium\"}",
+      "equivalenceNote": "TCGdex EN sv10-180: variantes do mesmo registro, sem equival�ncia entre IDs/artes diferentes. Fonte https://api.tcgdex.net/v2/en/cards/sv10-180; snapshot SHA-256 2e0988f2e2f034fcc0fba6ea16c6bdb71b0a55426c2735c80d02d40911ed2b19; metadados/variants_detailed preservados no cache. Evid�ncia do c�digo de cole��o: {\"field\": \"abbreviation.official\", \"sha256\": \"6b407f486b01ae0d1fbcc55b1d705a59242840f734a9eb575420d1913ae2c0cf\", \"sourceUrl\": \"https://api.tcgdex.net/v2/en/sets/sv10\"}. Legalidade Standard BR pendente de auditoria individual."
+    }
+  ],
+  "cardPrints": [
+    {
+      "id": "sample:twm:135:en:normal",
+      "playableId": "play:twm-135",
+      "name": "Eevee",
+      "setCode": "TWM",
+      "setName": "Twilight Masquerade",
+      "number": "135",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": "https://assets.tcgdex.net/en/sv/sv06/135/high.webp",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-135",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Marca H confirmada no cat�logo e aceita pelo manual f�sico; banimentos e erratas atuais n�o foram integralmente auditados. Provedor standard=true n�o certifica standard-br."
+      }
+    },
+    {
+      "id": "sample:twm:135:en:reverse",
+      "playableId": "play:twm-135",
+      "name": "Eevee",
+      "setCode": "TWM",
+      "setName": "Twilight Masquerade",
+      "number": "135",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "H",
+      "imageUrl": "https://assets.tcgdex.net/en/sv/sv06/135/high.webp",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-135",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Variante reverse confirmada no provedor; imagem compartilhada � ilustrativa, sem retratar acabamento. Marca H n�o basta sem auditoria atual de banimentos/erratas."
+      }
+    },
+    {
+      "id": "sample:twm:188:en:holo",
+      "playableId": "play:twm-135",
+      "name": "Eevee",
+      "setCode": "TWM",
+      "setName": "Twilight Masquerade",
+      "number": "188",
+      "language": "en",
+      "finish": "holo",
+      "regulationMark": "H",
+      "imageUrl": null,
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-188",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Arte equivalente e marca H verificadas no provedor; auditoria atual de banimentos/erratas pendente."
+      }
+    },
+    {
+      "id": "sample:obf:166:en:normal",
+      "playableId": "play:obf-166",
+      "name": "Eevee",
+      "setCode": "OBF",
+      "setName": "Obsidian Flames",
+      "number": "166",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "G",
+      "imageUrl": null,
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv03-166",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Marca G fora das marcas atuais e provedor standard=false. Falta auditoria de poss�veis reimpress�es/exce��es para declarar illegal; n�o � equivalente a Eevee TWM 135."
+      }
+    },
+    {
+      "id": "sample:tef:144:en:normal",
+      "playableId": "play:tef-144",
+      "name": "Buddy-Buddy Poffin",
+      "setCode": "TEF",
+      "setName": "Temporal Forces",
+      "number": "144",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": null,
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv05-144",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Marca H e efeito verificados; lan�amento, banimentos e erratas atuais ainda sem auditoria completa. N�o inferir legal por marca."
+      }
+    },
+    {
+      "id": "sample:tef:159:en:normal",
+      "playableId": "play:tef-159",
+      "name": "Rescue Board",
+      "setCode": "TEF",
+      "setName": "Temporal Forces",
+      "number": "159",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": null,
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv05-159",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Marca H e tipo Tool verificados; lan�amento, banimentos e erratas atuais ainda sem auditoria completa."
+      }
+    },
+    {
+      "id": "sample:sve:001:en:normal",
+      "playableId": "play:sve-001",
+      "name": "Grass Energy",
+      "setCode": "SVE",
+      "setName": "Scarlet & Violet Energy",
+      "number": "001",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": null,
+      "imageUrl": null,
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sve-001",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Energia b�sica identificada; ilimitada para constru��o. Legalidade individual permanece pendente de auditoria de exce��es/banimentos; aus�ncia de marca n�o � prova de ilegalidade."
+      }
+    },
+    {
+      "id": "sample:sve:002:en:normal",
+      "playableId": "play:sve-002",
+      "name": "Fire Energy",
+      "setCode": "SVE",
+      "setName": "Scarlet & Violet Energy",
+      "number": "002",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": null,
+      "imageUrl": null,
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sve-002",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Energia b�sica identificada; ilimitada para constru��o. Legalidade individual permanece pendente de auditoria de exce��es/banimentos; aus�ncia de marca n�o � prova de ilegalidade."
+      }
+    },
+    {
+      "id": "sample:sve:005:en:normal",
+      "playableId": "play:sve-005",
+      "name": "Psychic Energy",
+      "setCode": "SVE",
+      "setName": "Scarlet & Violet Energy",
+      "number": "005",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": null,
+      "imageUrl": null,
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sve-005",
+      "verifiedAt": "2026-11-29",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-29",
+        "sourceUrl": "https://play.pokemon.com/pt-br/resources/rules/?category=tcg",
+        "reason": "Energia b�sica identificada; ilimitada para constru��o. Legalidade individual permanece pendente de auditoria de exce��es/banimentos; aus�ncia de marca n�o � prova de ilegalidade."
+      }
+    },
+    {
+      "id": "tcgdex:me01-114:en:normal",
+      "playableId": "play:tcgdex:me01-114",
+      "name": "Boss's Orders",
+      "setCode": "MEG",
+      "setName": "Mega Evolution",
+      "number": "114",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_114_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-114",
+      "verifiedAt": "2026-11-30T00:06:28.362107+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-114",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me01-114:en:reverse",
+      "playableId": "play:tcgdex:me01-114",
+      "name": "Boss's Orders",
+      "setCode": "MEG",
+      "setName": "Mega Evolution",
+      "number": "114",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_114_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-114",
+      "verifiedAt": "2026-11-30T00:06:28.362107+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-114",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me01-131:en:normal",
+      "playableId": "play:tcgdex:me01-131",
+      "name": "Ultra Ball",
+      "setCode": "MEG",
+      "setName": "Mega Evolution",
+      "number": "131",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_131_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-131",
+      "verifiedAt": "2026-11-30T00:06:30.409848+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-131",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me01-131:en:reverse",
+      "playableId": "play:tcgdex:me01-131",
+      "name": "Ultra Ball",
+      "setCode": "MEG",
+      "setName": "Mega Evolution",
+      "number": "131",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_131_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-131",
+      "verifiedAt": "2026-11-30T00:06:30.409848+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me01-131",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me02.5-142:en:holo",
+      "playableId": "play:tcgdex:me02.5-142",
+      "name": "Fezandipiti ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "142",
+      "language": "en",
+      "finish": "holo",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me02.5-142",
+      "verifiedAt": "2026-11-30T00:06:32.427201+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me02.5-142",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me02.5-196:en:normal",
+      "playableId": "play:tcgdex:me02.5-196",
+      "name": "Night Stretcher",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "196",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_196_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me02.5-196",
+      "verifiedAt": "2026-11-30T00:06:34.399684+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me02.5-196",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me02.5-196:en:reverse",
+      "playableId": "play:tcgdex:me02.5-196",
+      "name": "Night Stretcher",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "196",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_196_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me02.5-196",
+      "verifiedAt": "2026-11-30T00:06:34.399684+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me02.5-196",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me03-081:en:normal",
+      "playableId": "play:tcgdex:me03-081",
+      "name": "Pok� Pad",
+      "setCode": "POR",
+      "setName": "Perfect Order",
+      "number": "081",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "J",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_081_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me03-081",
+      "verifiedAt": "2026-11-30T00:06:37.409357+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me03-081",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me03-081:en:reverse",
+      "playableId": "play:tcgdex:me03-081",
+      "name": "Pok� Pad",
+      "setCode": "POR",
+      "setName": "Perfect Order",
+      "number": "081",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "J",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_081_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me03-081",
+      "verifiedAt": "2026-11-30T00:06:37.409357+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me03-081",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me04-082:en:normal",
+      "playableId": "play:tcgdex:me04-082",
+      "name": "Special Red Card",
+      "setCode": "CRI",
+      "setName": "Chaos Rising",
+      "number": "082",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "J",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me04-082",
+      "verifiedAt": "2026-11-30T00:06:38.504652+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me04-082",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:me04-082:en:reverse",
+      "playableId": "play:tcgdex:me04-082",
+      "name": "Special Red Card",
+      "setCode": "CRI",
+      "setName": "Chaos Rising",
+      "number": "082",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "J",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me04-082",
+      "verifiedAt": "2026-11-30T00:06:38.504652+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/me04-082",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv06-095:en:normal",
+      "playableId": "play:tcgdex:sv06-095",
+      "name": "Munkidori",
+      "setCode": "TWM",
+      "setName": "Twilight Masquerade",
+      "number": "095",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_095_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-095",
+      "verifiedAt": "2026-11-30T00:06:40.441199+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-095",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv06-095:en:reverse",
+      "playableId": "play:tcgdex:sv06-095",
+      "name": "Munkidori",
+      "setCode": "TWM",
+      "setName": "Twilight Masquerade",
+      "number": "095",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_095_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-095",
+      "verifiedAt": "2026-11-30T00:06:40.441199+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-095",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv06-095:en:holo",
+      "playableId": "play:tcgdex:sv06-095",
+      "name": "Munkidori",
+      "setCode": "TWM",
+      "setName": "Twilight Masquerade",
+      "number": "095",
+      "language": "en",
+      "finish": "holo",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_095_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-095",
+      "verifiedAt": "2026-11-30T00:06:40.441199+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-095",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv06-163:en:holo",
+      "playableId": "play:tcgdex:sv06-163",
+      "name": "Secret Box",
+      "setCode": "TWM",
+      "setName": "Twilight Masquerade",
+      "number": "163",
+      "language": "en",
+      "finish": "holo",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_163_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-163",
+      "verifiedAt": "2026-11-30T00:06:41.412495+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06-163",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv06.5-039:en:holo",
+      "playableId": "play:tcgdex:sv06.5-039",
+      "name": "Pecharunt ex",
+      "setCode": "SFA",
+      "setName": "Shrouded Fable",
+      "number": "039",
+      "language": "en",
+      "finish": "holo",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_039_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06.5-039",
+      "verifiedAt": "2026-11-30T00:06:42.414577+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv06.5-039",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv08-170:en:normal",
+      "playableId": "play:tcgdex:sv08-170",
+      "name": "Cyrano",
+      "setCode": "SSP",
+      "setName": "Surging Sparks",
+      "number": "170",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_170_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-170",
+      "verifiedAt": "2026-11-30T00:06:43.416807+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-170",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv08-170:en:reverse",
+      "playableId": "play:tcgdex:sv08-170",
+      "name": "Cyrano",
+      "setCode": "SSP",
+      "setName": "Surging Sparks",
+      "number": "170",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_170_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-170",
+      "verifiedAt": "2026-11-30T00:06:43.416807+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-170",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv08-177:en:normal",
+      "playableId": "play:tcgdex:sv08-177",
+      "name": "Gravity Mountain",
+      "setCode": "SSP",
+      "setName": "Surging Sparks",
+      "number": "177",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-177",
+      "verifiedAt": "2026-11-30T00:06:44.447445+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-177",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv08-177:en:reverse",
+      "playableId": "play:tcgdex:sv08-177",
+      "name": "Gravity Mountain",
+      "setCode": "SSP",
+      "setName": "Surging Sparks",
+      "number": "177",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-177",
+      "verifiedAt": "2026-11-30T00:06:44.447445+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv08-177",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv09-097:en:normal",
+      "playableId": "play:tcgdex:sv09-097",
+      "name": "N's Zorua",
+      "setCode": "JTG",
+      "setName": "Journey Together",
+      "number": "097",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_097_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-097",
+      "verifiedAt": "2026-11-30T00:06:46.435666+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-097",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv09-097:en:reverse",
+      "playableId": "play:tcgdex:sv09-097",
+      "name": "N's Zorua",
+      "setCode": "JTG",
+      "setName": "Journey Together",
+      "number": "097",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_097_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-097",
+      "verifiedAt": "2026-11-30T00:06:46.435666+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-097",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv09-143:en:normal",
+      "playableId": "play:tcgdex:sv09-143",
+      "name": "Black Belt's Training",
+      "setCode": "JTG",
+      "setName": "Journey Together",
+      "number": "143",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_143_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-143",
+      "verifiedAt": "2026-11-30T00:06:48.483700+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-143",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv09-143:en:reverse",
+      "playableId": "play:tcgdex:sv09-143",
+      "name": "Black Belt's Training",
+      "setCode": "JTG",
+      "setName": "Journey Together",
+      "number": "143",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "H",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_143_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-143",
+      "verifiedAt": "2026-11-30T00:06:48.483700+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv09-143",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv10-180:en:normal",
+      "playableId": "play:tcgdex:sv10-180",
+      "name": "Team Rocket's Watchtower",
+      "setCode": "DRI",
+      "setName": "Destined Rivals",
+      "number": "180",
+      "language": "en",
+      "finish": "normal",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_180_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv10-180",
+      "verifiedAt": "2026-11-30T00:06:51.451888+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv10-180",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    },
+    {
+      "id": "tcgdex:sv10-180:en:reverse",
+      "playableId": "play:tcgdex:sv10-180",
+      "name": "Team Rocket's Watchtower",
+      "setCode": "DRI",
+      "setName": "Destined Rivals",
+      "number": "180",
+      "language": "en",
+      "finish": "reverse",
+      "regulationMark": "I",
+      "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_180_R_EN.png",
+      "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv10-180",
+      "verifiedAt": "2026-11-30T00:06:51.451888+00:00",
+      "legality": {
+        "status": "unknown",
+        "formatId": "standard-br",
+        "asOf": "2026-11-30",
+        "sourceUrl": "https://api.tcgdex.net/v2/en/cards/sv10-180",
+        "reason": "Metadados do provedor importados; legal.standard � filtro de escopo, n�o legalidade f�sica brasileira. Auditoria de regras/especiais, banimentos, erratas e lan�amentos pendente."
+      }
+    }
+  ]
+}
+

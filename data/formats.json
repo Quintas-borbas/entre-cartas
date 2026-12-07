@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "formats": [
+    {
+      "id": "standard-br",
+      "name": "Padr�o f�sico - Brasil",
+      "region": "BR",
+      "asOf": "2026-11-29",
+      "regulationMarks": ["H", "I", "J"],
+      "sourceUrl": "https://mcdn.pokemon.com/pokemon-prod/raw/upload/v1/live/static-assets/content-assets/cms2/pdf/play-pokemon/rules/play-pokemon-tcg-tournament-handbook-en.pdf",
+      "notes": "Manual f�sico oficial, revis�o 21/05/2026: se��o 4 define 60 cartas e limite por nome ingl�s; 4.1.1 confirma H/I/J. Marca n�o certifica carta individual: verificar lan�amento, banimentos, erratas e reimpress�es. Status individual no cat�logo permanece unknown por auditoria incompleta de banimentos/erratas em 29/11/2026. Ingl�s aceito no Brasil conforme 2.3. Rulebook p.22 exige ao menos um Pok�mon B�sico. A carta � comunidade de mar�o trata de TCG Live; n�o foi usada como vig�ncia f�sica. Este arquivo descreve regras documentadas, sem prometer cat�logo completo ou validade de evento espec�fico."
+    }
+  ]
+}
+
